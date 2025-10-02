@@ -1,0 +1,4 @@
+ipykernel
+bs4
+numpy
+pandas
